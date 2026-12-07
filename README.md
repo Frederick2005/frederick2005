@@ -14,10 +14,10 @@ Replace all BOLD CAPS LOCK text and bracketed links [] with your own info.
   <a href="https://github.com/Frederick2005">
     <img src="https://img.shields.io/github/stars/Frederick2005?label=Total%20Stars&style=for-the-badge&color=brightgreen" alt="Stars" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/akampa-fredrick-4988aa399/">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:fredrickakampa@gmail.com">
     <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -31,17 +31,12 @@ Replace all BOLD CAPS LOCK text and bracketed links [] with your own info.
   <tr>
     <td>
       <ul style="font-size: 18px; list-style-type: '✅ ';">
-        <li>🔭 <strong>Currently building</strong>: <a href="LINK">leatha</a></li>
-        <li>🌱 <strong>Learning</strong>: Rust / Kubernetes / AI Agents</li>
+        <li>🔭 <strong>Currently building</strong>: <a href="eatha.fredrickakampa-22f.workers.dev">leatha</a></li>
         <li>👯 <strong>Open to collaborate</strong>: on innovative OSS projects</li>
         <li>💬 <strong>Ask me about</strong>: System Design, Python, React, DevOps</li>
         <li>⚡ <strong>Fun fact</strong>: I wrote my first script at age 12!</li>
       </ul>
     </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frederick2005&layout=compact&theme=radical&hide_border=true&card_width=250" alt="Top Langs" />
-    </td>
-  </tr>
 </table>
 
 ---
@@ -64,14 +59,6 @@ Replace all BOLD CAPS LOCK text and bracketed links [] with your own info.
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="70" height="70" alt="TS"/>
         <br/><strong>TypeScript</strong>
       </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="70" height="70" alt="Java"/>
-        <br/><strong>Java</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="70" height="70" alt="Go"/>
-        <br/><strong>Golang</strong>
-      </td>
     </tr>
     <tr>
       <td align="center" width="120" height="120">
@@ -90,10 +77,6 @@ Replace all BOLD CAPS LOCK text and bracketed links [] with your own info.
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="70" height="70" alt="Express"/>
         <br/><strong>Express</strong>
       </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="70" height="70" alt="Django"/>
-        <br/><strong>Django</strong>
-      </td>
     </tr>
     <tr>
       <td align="center" width="120" height="120">
@@ -101,42 +84,8 @@ Replace all BOLD CAPS LOCK text and bracketed links [] with your own info.
         <br/><strong>PostgreSQL</strong>
       </td>
       <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="70" height="70" alt="MongoDB"/>
-        <br/><strong>MongoDB</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="70" height="70" alt="MySQL"/>
-        <br/><strong>MySQL</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="70" height="70" alt="Docker"/>
-        <br/><strong>Docker</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="70" height="70" alt="K8s"/>
-        <br/><strong>Kubernetes</strong>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aws/aws-original.svg" width="70" height="70" alt="AWS"/>
-        <br/><strong>AWS</strong>
-      </td>
-      <td align="center" width="120" height="120">
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="70" height="70" alt="Git"/>
         <br/><strong>Git</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="70" height="70" alt="Linux"/>
-        <br/><strong>Linux</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="70" height="70" alt="Redis"/>
-        <br/><strong>Redis</strong>
-      </td>
-      <td align="center" width="120" height="120">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="70" height="70" alt="Nginx"/>
-        <br/><strong>Nginx</strong>
       </td>
     </tr>
   </table>
@@ -177,14 +126,9 @@ Replace all BOLD CAPS LOCK text and bracketed links [] with your own info.
   <a href="https://twitter.com/kam47__">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=0D1117" height="60" />
   </a>
-  <a href="https://dev.to/YOUR_DEVTO">
-    <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white&labelColor=0D1117" height="60" />
-  </a>
+ 
   <a href="https://youtube.com/@Kam47-wf9zg">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D1117" height="60" />
-  </a>
-  <a href="https://www.buymeacoffee.com/YOUR_COFFEE">
-    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black&labelColor=0D1117" height="60" />
   </a>
 </p>
 
